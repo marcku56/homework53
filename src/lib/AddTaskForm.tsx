@@ -1,13 +1,22 @@
-const AddTaskForm = () => {
+import type {ChangeEventHandler, MouseEventHandler} from "react";
+
+interface Props {
+    value: string;
+    onTaskChange: ChangeEventHandler<HTMLInputElement>;
+    onAddClick: MouseEventHandler;
+}
+
+const AddTaskForm = (props: Props) => {
+    const {value, onTaskChange, onAddClick} = props;
     return (
-        <div>
+        <div className="addTaskForm">
             <input
             type="text"
+            value={value}
+            onChange={onTaskChange}
+            className="taskInput"
             />
-
-            <button>
-                Add Task
-            </button>
+            <button onClick={onAddClick} className="taskBtn">Add Task</button>
         </div>
     );
 };

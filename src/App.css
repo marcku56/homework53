@@ -1,0 +1,48 @@
+.addTaskForm {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+    margin-bottom: 60px;
+}
+
+.taskInput {
+    width: 45%;
+    border: 2px solid white;
+    background: none;
+}
+
+.taskBtn {
+    padding: 10px;
+    background: none;
+    border: 2px solid white;
+    color: white;
+}
+
+.taskBtn:hover {
+    background-color: white;
+    border: none;
+    color: black;
+}
+
+.delBtn {
+    padding: 10px;
+    background: none;
+    border: 2px solid white;
+    color: white;
+}
+
+.delBtn:hover {
+    background-color: white;
+    border: none;
+    color: black;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid white;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
